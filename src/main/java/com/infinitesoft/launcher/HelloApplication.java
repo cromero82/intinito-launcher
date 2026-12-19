@@ -16,7 +16,7 @@ public class HelloApplication extends Application {
         Scene scene = new Scene(fxmlLoader.load(), 900, 680);
         controller = fxmlLoader.getController();
 
-        stage.setTitle("Infinito Services Launcher");
+        stage.setTitle(AppVersion.windowTitle());
         stage.setScene(scene);
         stage.show();
     }
